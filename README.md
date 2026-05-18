@@ -279,9 +279,9 @@ For formulation studies, keep the surrogate fixed unless the surrogate itself is
   journal={IEEE Access}, 
   title={A Systematic Benchmark of Reinforcement Learning Formulations for Tendon-Driven Continuum Robot Control}, 
   year={2026},
-  volume={},
+  volume={14},
   number={},
-  pages={1-1},
+  pages={69907-69922},
   keywords={Filtering;Contacts;Circuits and systems;Feedback;Circuits;Filters;Central Processing Unit;Oscillators;Protocols;Communication systems;Continuum robots;reinforcement learning;tendon-driven robots;benchmarking;state-reward design;kinematic control;soft robotics},
   doi={10.1109/ACCESS.2026.3690990}}
 ```
